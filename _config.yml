@@ -1,0 +1,10 @@
+title: reeldrop guides
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude: [README.md]
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
